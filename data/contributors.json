@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-28T03:43:10Z",
+  "generatedAt": "2026-11-29T02:49:36Z",
   "repo": "tencentcloud/CubeSandbox",
   "htmlUrl": "https://github.com/TencentCloud/CubeSandbox",
   "stats": {
     "contributors": 147,
-    "commits": 1318,
-    "stars": 13479
+    "commits": 1320,
+    "stars": 13483
   },
   "activeContributors": [
     {
@@ -48,7 +48,7 @@
       "login": "kinwin-ustc",
       "htmlUrl": "https://github.com/kinwin-ustc",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1566908?v=4",
-      "contributions": 40
+      "contributions": 42
     },
     {
       "login": "liciazhu",
