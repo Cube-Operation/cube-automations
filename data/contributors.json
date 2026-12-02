@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T10:23:59Z",
+  "generatedAt": "2026-12-02T17:14:51Z",
   "repo": "tencentcloud/CubeSandbox",
   "htmlUrl": "https://github.com/TencentCloud/CubeSandbox",
   "stats": {
-    "contributors": 150,
-    "commits": 1334,
-    "stars": 13511
+    "contributors": 153,
+    "commits": 1343,
+    "stars": 13531
   },
   "activeContributors": [
     {
@@ -33,22 +33,22 @@
       "contributions": 68
     },
     {
+      "login": "ls-ggg",
+      "htmlUrl": "https://github.com/ls-ggg",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/48054568?v=4",
+      "contributions": 66
+    },
+    {
       "login": "luzhixing12345",
       "htmlUrl": "https://github.com/luzhixing12345",
       "avatarUrl": "https://avatars.githubusercontent.com/u/56221493?v=4",
       "contributions": 66
     },
     {
-      "login": "ls-ggg",
-      "htmlUrl": "https://github.com/ls-ggg",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/48054568?v=4",
-      "contributions": 65
-    },
-    {
       "login": "kinwin-ustc",
       "htmlUrl": "https://github.com/kinwin-ustc",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1566908?v=4",
-      "contributions": 42
+      "contributions": 45
     },
     {
       "login": "liciazhu",
@@ -72,7 +72,7 @@
       "login": "xiaojunxiang2023",
       "htmlUrl": "https://github.com/xiaojunxiang2023",
       "avatarUrl": "https://avatars.githubusercontent.com/u/65019264?v=4",
-      "contributions": 27
+      "contributions": 28
     },
     {
       "login": "caoqianyun",
@@ -413,6 +413,12 @@
       "contributions": 2
     },
     {
+      "login": "lantiangithubcoder",
+      "htmlUrl": "https://github.com/lantiangithubcoder",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/81398857?v=4",
+      "contributions": 2
+    },
+    {
       "login": "leonoxo",
       "htmlUrl": "https://github.com/leonoxo",
       "avatarUrl": "https://avatars.githubusercontent.com/u/29396943?v=4",
@@ -671,15 +677,15 @@
       "contributions": 1
     },
     {
-      "login": "lantiangithubcoder",
-      "htmlUrl": "https://github.com/lantiangithubcoder",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/81398857?v=4",
-      "contributions": 1
-    },
-    {
       "login": "lixf311",
       "htmlUrl": "https://github.com/lixf311",
       "avatarUrl": "https://avatars.githubusercontent.com/u/19970815?v=4",
+      "contributions": 1
+    },
+    {
+      "login": "luckercs",
+      "htmlUrl": "https://github.com/luckercs",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/33423421?v=4",
       "contributions": 1
     },
     {
@@ -797,6 +803,12 @@
       "contributions": 1
     },
     {
+      "login": "tovyjs",
+      "htmlUrl": "https://github.com/tovyjs",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/9973353?v=4",
+      "contributions": 1
+    },
+    {
       "login": "tristone13th",
       "htmlUrl": "https://github.com/tristone13th",
       "avatarUrl": "https://avatars.githubusercontent.com/u/17382962?v=4",
@@ -866,6 +878,12 @@
       "login": "yangjinqian128",
       "htmlUrl": "https://github.com/yangjinqian128",
       "avatarUrl": "https://avatars.githubusercontent.com/u/55012558?v=4",
+      "contributions": 1
+    },
+    {
+      "login": "yuan-aaron",
+      "htmlUrl": "https://github.com/yuan-aaron",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/92031329?v=4",
       "contributions": 1
     },
     {
