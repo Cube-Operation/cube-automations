@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-03T21:20:19Z",
+  "generatedAt": "2026-12-04T10:55:26Z",
   "repo": "tencentcloud/CubeSandbox",
   "htmlUrl": "https://github.com/TencentCloud/CubeSandbox",
   "stats": {
     "contributors": 155,
-    "commits": 1351,
-    "stars": 13547
+    "commits": 1358,
+    "stars": 13552
   },
   "activeContributors": [
     {
       "login": "fslongjin",
       "htmlUrl": "https://github.com/fslongjin",
       "avatarUrl": "https://avatars.githubusercontent.com/u/63215266?v=4",
-      "contributions": 359
+      "contributions": 364
     },
     {
       "login": "lkml-likexu",
@@ -54,7 +54,7 @@
       "login": "liciazhu",
       "htmlUrl": "https://github.com/liciazhu",
       "avatarUrl": "https://avatars.githubusercontent.com/u/284541831?v=4",
-      "contributions": 41
+      "contributions": 43
     },
     {
       "login": "lisongqian",
