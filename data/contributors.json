@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-05T03:20:25Z",
+  "generatedAt": "2026-12-06T02:58:05Z",
   "repo": "tencentcloud/CubeSandbox",
   "htmlUrl": "https://github.com/TencentCloud/CubeSandbox",
   "stats": {
-    "contributors": 155,
-    "commits": 1363,
-    "stars": 13551
+    "contributors": 156,
+    "commits": 1374,
+    "stars": 13556
   },
   "activeContributors": [
     {
       "login": "fslongjin",
       "htmlUrl": "https://github.com/fslongjin",
       "avatarUrl": "https://avatars.githubusercontent.com/u/63215266?v=4",
-      "contributions": 365
+      "contributions": 371
     },
     {
       "login": "lkml-likexu",
@@ -24,7 +24,7 @@
       "login": "zyl1121",
       "htmlUrl": "https://github.com/zyl1121",
       "avatarUrl": "https://avatars.githubusercontent.com/u/62997582?v=4",
-      "contributions": 70
+      "contributions": 71
     },
     {
       "login": "chenhengqi",
@@ -48,7 +48,7 @@
       "login": "kinwin-ustc",
       "htmlUrl": "https://github.com/kinwin-ustc",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1566908?v=4",
-      "contributions": 45
+      "contributions": 46
     },
     {
       "login": "liciazhu",
@@ -138,7 +138,7 @@
       "login": "zhouxianping",
       "htmlUrl": "https://github.com/zhouxianping",
       "avatarUrl": "https://avatars.githubusercontent.com/u/9813799?v=4",
-      "contributions": 6
+      "contributions": 7
     },
     {
       "login": "up2wing",
@@ -407,6 +407,12 @@
       "contributions": 2
     },
     {
+      "login": "Gong-qg",
+      "htmlUrl": "https://github.com/Gong-qg",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/56543489?v=4",
+      "contributions": 2
+    },
+    {
       "login": "JackWeiw",
       "htmlUrl": "https://github.com/JackWeiw",
       "avatarUrl": "https://avatars.githubusercontent.com/u/126441921?v=4",
@@ -635,12 +641,6 @@
       "contributions": 1
     },
     {
-      "login": "Gong-qg",
-      "htmlUrl": "https://github.com/Gong-qg",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/56543489?v=4",
-      "contributions": 1
-    },
-    {
       "login": "honkiko",
       "htmlUrl": "https://github.com/honkiko",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1737110?v=4",
@@ -698,6 +698,12 @@
       "login": "LuckVd",
       "htmlUrl": "https://github.com/LuckVd",
       "avatarUrl": "https://avatars.githubusercontent.com/u/37114923?v=4",
+      "contributions": 1
+    },
+    {
+      "login": "ly9chee",
+      "htmlUrl": "https://github.com/ly9chee",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/54972801?v=4",
       "contributions": 1
     },
     {
