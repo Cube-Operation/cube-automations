@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-06T02:58:05Z",
+  "generatedAt": "2026-12-07T02:59:43Z",
   "repo": "tencentcloud/CubeSandbox",
   "htmlUrl": "https://github.com/TencentCloud/CubeSandbox",
   "stats": {
     "contributors": 156,
-    "commits": 1374,
-    "stars": 13556
+    "commits": 1377,
+    "stars": 13561
   },
   "activeContributors": [
     {
       "login": "fslongjin",
       "htmlUrl": "https://github.com/fslongjin",
       "avatarUrl": "https://avatars.githubusercontent.com/u/63215266?v=4",
-      "contributions": 371
+      "contributions": 374
     },
     {
       "login": "lkml-likexu",
