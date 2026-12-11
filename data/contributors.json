@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-10T10:09:06Z",
+  "generatedAt": "2026-12-11T11:23:25Z",
   "repo": "tencentcloud/CubeSandbox",
   "htmlUrl": "https://github.com/TencentCloud/CubeSandbox",
   "stats": {
     "contributors": 160,
-    "commits": 1452,
-    "stars": 13601
+    "commits": 1459,
+    "stars": 13625
   },
   "activeContributors": [
     {
       "login": "fslongjin",
       "htmlUrl": "https://github.com/fslongjin",
       "avatarUrl": "https://avatars.githubusercontent.com/u/63215266?v=4",
-      "contributions": 394
+      "contributions": 398
     },
     {
       "login": "lkml-likexu",
@@ -24,7 +24,7 @@
       "login": "luzhixing12345",
       "htmlUrl": "https://github.com/luzhixing12345",
       "avatarUrl": "https://avatars.githubusercontent.com/u/56221493?v=4",
-      "contributions": 72
+      "contributions": 73
     },
     {
       "login": "ls-ggg",
@@ -48,7 +48,7 @@
       "login": "kinwin-ustc",
       "htmlUrl": "https://github.com/kinwin-ustc",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1566908?v=4",
-      "contributions": 55
+      "contributions": 56
     },
     {
       "login": "liciazhu",
@@ -227,6 +227,12 @@
       "contributions": 6
     },
     {
+      "login": "JiaxPeaceLove",
+      "htmlUrl": "https://github.com/JiaxPeaceLove",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/305399188?v=4",
+      "contributions": 6
+    },
+    {
       "login": "DualPhaseDev",
       "htmlUrl": "https://github.com/DualPhaseDev",
       "avatarUrl": "https://avatars.githubusercontent.com/u/50400166?v=4",
@@ -236,12 +242,6 @@
       "login": "enonnay",
       "htmlUrl": "https://github.com/enonnay",
       "avatarUrl": "https://avatars.githubusercontent.com/u/51870372?v=4",
-      "contributions": 5
-    },
-    {
-      "login": "JiaxPeaceLove",
-      "htmlUrl": "https://github.com/JiaxPeaceLove",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/305399188?v=4",
       "contributions": 5
     },
     {
