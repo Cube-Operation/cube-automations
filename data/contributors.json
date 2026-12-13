@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-12T11:42:38Z",
+  "generatedAt": "2026-12-13T09:26:00Z",
   "repo": "tencentcloud/CubeSandbox",
   "htmlUrl": "https://github.com/TencentCloud/CubeSandbox",
   "stats": {
-    "contributors": 160,
-    "commits": 1463,
-    "stars": 13618
+    "contributors": 161,
+    "commits": 1466,
+    "stars": 13622
   },
   "activeContributors": [
     {
@@ -27,15 +27,15 @@
       "contributions": 73
     },
     {
-      "login": "ls-ggg",
-      "htmlUrl": "https://github.com/ls-ggg",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/48054568?v=4",
-      "contributions": 71
-    },
-    {
       "login": "zyl1121",
       "htmlUrl": "https://github.com/zyl1121",
       "avatarUrl": "https://avatars.githubusercontent.com/u/62997582?v=4",
+      "contributions": 73
+    },
+    {
+      "login": "ls-ggg",
+      "htmlUrl": "https://github.com/ls-ggg",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/48054568?v=4",
       "contributions": 71
     },
     {
@@ -902,6 +902,12 @@
       "login": "Xaprice",
       "htmlUrl": "https://github.com/Xaprice",
       "avatarUrl": "https://avatars.githubusercontent.com/u/8281804?v=4",
+      "contributions": 1
+    },
+    {
+      "login": "xavier-qy",
+      "htmlUrl": "https://github.com/xavier-qy",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/360936262?v=4",
       "contributions": 1
     },
     {
