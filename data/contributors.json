@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-17T02:02:38Z",
+  "generatedAt": "2026-12-18T01:13:09Z",
   "repo": "tencentcloud/CubeSandbox",
   "htmlUrl": "https://github.com/TencentCloud/CubeSandbox",
   "stats": {
-    "contributors": 161,
-    "commits": 1497,
-    "stars": 13663
+    "contributors": 162,
+    "commits": 1514,
+    "stars": 13672
   },
   "activeContributors": [
     {
       "login": "fslongjin",
       "htmlUrl": "https://github.com/fslongjin",
       "avatarUrl": "https://avatars.githubusercontent.com/u/63215266?v=4",
-      "contributions": 406
+      "contributions": 409
     },
     {
       "login": "lkml-likexu",
       "htmlUrl": "https://github.com/lkml-likexu",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5671315?v=4",
-      "contributions": 118
+      "contributions": 121
     },
     {
       "login": "luzhixing12345",
       "htmlUrl": "https://github.com/luzhixing12345",
       "avatarUrl": "https://avatars.githubusercontent.com/u/56221493?v=4",
-      "contributions": 77
+      "contributions": 79
+    },
+    {
+      "login": "ls-ggg",
+      "htmlUrl": "https://github.com/ls-ggg",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/48054568?v=4",
+      "contributions": 73
     },
     {
       "login": "zyl1121",
       "htmlUrl": "https://github.com/zyl1121",
       "avatarUrl": "https://avatars.githubusercontent.com/u/62997582?v=4",
       "contributions": 73
-    },
-    {
-      "login": "ls-ggg",
-      "htmlUrl": "https://github.com/ls-ggg",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/48054568?v=4",
-      "contributions": 72
     },
     {
       "login": "chenhengqi",
@@ -48,7 +48,7 @@
       "login": "kinwin-ustc",
       "htmlUrl": "https://github.com/kinwin-ustc",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1566908?v=4",
-      "contributions": 61
+      "contributions": 62
     },
     {
       "login": "liciazhu",
@@ -87,16 +87,16 @@
       "contributions": 20
     },
     {
+      "login": "exsz",
+      "htmlUrl": "https://github.com/exsz",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/10356728?v=4",
+      "contributions": 19
+    },
+    {
       "login": "tinklone",
       "htmlUrl": "https://github.com/tinklone",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5370727?v=4",
       "contributions": 19
-    },
-    {
-      "login": "exsz",
-      "htmlUrl": "https://github.com/exsz",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/10356728?v=4",
-      "contributions": 17
     },
     {
       "login": "wbzdssm",
@@ -156,7 +156,7 @@
       "login": "charliecgxu",
       "htmlUrl": "https://github.com/charliecgxu",
       "avatarUrl": "https://avatars.githubusercontent.com/u/72770768?v=4",
-      "contributions": 6
+      "contributions": 8
     },
     {
       "login": "up2wing",
@@ -497,6 +497,12 @@
       "contributions": 2
     },
     {
+      "login": "shengzhaowei",
+      "htmlUrl": "https://github.com/shengzhaowei",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/104672881?v=4",
+      "contributions": 2
+    },
+    {
       "login": "shsaihdsaiudh",
       "htmlUrl": "https://github.com/shsaihdsaiudh",
       "avatarUrl": "https://avatars.githubusercontent.com/u/196440533?v=4",
@@ -506,6 +512,12 @@
       "login": "wjunLu",
       "htmlUrl": "https://github.com/wjunLu",
       "avatarUrl": "https://avatars.githubusercontent.com/u/135617475?v=4",
+      "contributions": 2
+    },
+    {
+      "login": "xavier-qy",
+      "htmlUrl": "https://github.com/xavier-qy",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/360936262?v=4",
       "contributions": 2
     },
     {
@@ -902,12 +914,6 @@
       "login": "Xaprice",
       "htmlUrl": "https://github.com/Xaprice",
       "avatarUrl": "https://avatars.githubusercontent.com/u/8281804?v=4",
-      "contributions": 1
-    },
-    {
-      "login": "xavier-qy",
-      "htmlUrl": "https://github.com/xavier-qy",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/360936262?v=4",
       "contributions": 1
     },
     {
