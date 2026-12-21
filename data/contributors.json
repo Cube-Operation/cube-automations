@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-20T00:29:20Z",
+  "generatedAt": "2026-12-21T00:54:44Z",
   "repo": "tencentcloud/CubeSandbox",
   "htmlUrl": "https://github.com/TencentCloud/CubeSandbox",
   "stats": {
     "contributors": 165,
-    "commits": 1551,
-    "stars": 13684
+    "commits": 1554,
+    "stars": 13691
   },
   "activeContributors": [
     {
@@ -24,7 +24,7 @@
       "login": "luzhixing12345",
       "htmlUrl": "https://github.com/luzhixing12345",
       "avatarUrl": "https://avatars.githubusercontent.com/u/56221493?v=4",
-      "contributions": 81
+      "contributions": 82
     },
     {
       "login": "ls-ggg",
@@ -99,6 +99,12 @@
       "contributions": 19
     },
     {
+      "login": "charliecgxu",
+      "htmlUrl": "https://github.com/charliecgxu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/72770768?v=4",
+      "contributions": 16
+    },
+    {
       "login": "wbzdssm",
       "htmlUrl": "https://github.com/wbzdssm",
       "avatarUrl": "https://avatars.githubusercontent.com/u/31335322?v=4",
@@ -121,12 +127,6 @@
       "htmlUrl": "https://github.com/QingqLin",
       "avatarUrl": "https://avatars.githubusercontent.com/u/42768485?v=4",
       "contributions": 15
-    },
-    {
-      "login": "charliecgxu",
-      "htmlUrl": "https://github.com/charliecgxu",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/72770768?v=4",
-      "contributions": 14
     },
     {
       "login": "changpe1",
