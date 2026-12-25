@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-24T02:15:14Z",
+  "generatedAt": "2026-12-25T02:10:54Z",
   "repo": "tencentcloud/CubeSandbox",
   "htmlUrl": "https://github.com/TencentCloud/CubeSandbox",
   "stats": {
     "contributors": 167,
-    "commits": 1587,
-    "stars": 13710
+    "commits": 1591,
+    "stars": 13722
   },
   "activeContributors": [
     {
       "login": "fslongjin",
       "htmlUrl": "https://github.com/fslongjin",
       "avatarUrl": "https://avatars.githubusercontent.com/u/63215266?v=4",
-      "contributions": 425
+      "contributions": 426
     },
     {
       "login": "lkml-likexu",
@@ -102,7 +102,7 @@
       "login": "charliecgxu",
       "htmlUrl": "https://github.com/charliecgxu",
       "avatarUrl": "https://avatars.githubusercontent.com/u/72770768?v=4",
-      "contributions": 17
+      "contributions": 18
     },
     {
       "login": "wbzdssm",
@@ -257,6 +257,12 @@
       "contributions": 5
     },
     {
+      "login": "lex1ng",
+      "htmlUrl": "https://github.com/lex1ng",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/46962006?v=4",
+      "contributions": 5
+    },
+    {
       "login": "MeiSiristhebest",
       "htmlUrl": "https://github.com/MeiSiristhebest",
       "avatarUrl": "https://avatars.githubusercontent.com/u/124799179?v=4",
@@ -287,6 +293,12 @@
       "contributions": 4
     },
     {
+      "login": "ENCHIGO",
+      "htmlUrl": "https://github.com/ENCHIGO",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/38551565?v=4",
+      "contributions": 4
+    },
+    {
       "login": "HuChundong",
       "htmlUrl": "https://github.com/HuChundong",
       "avatarUrl": "https://avatars.githubusercontent.com/u/3194932?v=4",
@@ -302,12 +314,6 @@
       "login": "IT-Althusser",
       "htmlUrl": "https://github.com/IT-Althusser",
       "avatarUrl": "https://avatars.githubusercontent.com/u/265981866?v=4",
-      "contributions": 4
-    },
-    {
-      "login": "lex1ng",
-      "htmlUrl": "https://github.com/lex1ng",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/46962006?v=4",
       "contributions": 4
     },
     {
@@ -338,12 +344,6 @@
       "login": "dinedal",
       "htmlUrl": "https://github.com/dinedal",
       "avatarUrl": "https://avatars.githubusercontent.com/u/606028?v=4",
-      "contributions": 3
-    },
-    {
-      "login": "ENCHIGO",
-      "htmlUrl": "https://github.com/ENCHIGO",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/38551565?v=4",
       "contributions": 3
     },
     {
