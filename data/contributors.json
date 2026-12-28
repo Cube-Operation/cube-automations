@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T01:11:12Z",
+  "generatedAt": "2026-12-28T01:56:27Z",
   "repo": "tencentcloud/CubeSandbox",
   "htmlUrl": "https://github.com/TencentCloud/CubeSandbox",
   "stats": {
     "contributors": 167,
-    "commits": 1594,
-    "stars": 13736
+    "commits": 1596,
+    "stars": 13748
   },
   "activeContributors": [
     {
@@ -87,15 +87,15 @@
       "contributions": 21
     },
     {
-      "login": "aichitudou123",
-      "htmlUrl": "https://github.com/aichitudou123",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/145652255?v=4",
-      "contributions": 20
-    },
-    {
       "login": "charliecgxu",
       "htmlUrl": "https://github.com/charliecgxu",
       "avatarUrl": "https://avatars.githubusercontent.com/u/72770768?v=4",
+      "contributions": 21
+    },
+    {
+      "login": "aichitudou123",
+      "htmlUrl": "https://github.com/aichitudou123",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/145652255?v=4",
       "contributions": 20
     },
     {
@@ -281,6 +281,12 @@
       "contributions": 5
     },
     {
+      "login": "staryxchen",
+      "htmlUrl": "https://github.com/staryxchen",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/151037142?v=4",
+      "contributions": 5
+    },
+    {
       "login": "wg1026688210",
       "htmlUrl": "https://github.com/wg1026688210",
       "avatarUrl": "https://avatars.githubusercontent.com/u/14267759?v=4",
@@ -314,12 +320,6 @@
       "login": "IT-Althusser",
       "htmlUrl": "https://github.com/IT-Althusser",
       "avatarUrl": "https://avatars.githubusercontent.com/u/265981866?v=4",
-      "contributions": 4
-    },
-    {
-      "login": "staryxchen",
-      "htmlUrl": "https://github.com/staryxchen",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/151037142?v=4",
       "contributions": 4
     },
     {
@@ -983,8 +983,8 @@
       "contributions": 1
     },
     {
-      "login": "zehongye-gaga",
-      "htmlUrl": "https://github.com/zehongye-gaga",
+      "login": "zehongye",
+      "htmlUrl": "https://github.com/zehongye",
       "avatarUrl": "https://avatars.githubusercontent.com/u/277637559?v=4",
       "contributions": 1
     },
