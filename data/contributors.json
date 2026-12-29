@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-28T01:56:27Z",
+  "generatedAt": "2026-12-29T04:07:22Z",
   "repo": "tencentcloud/CubeSandbox",
   "htmlUrl": "https://github.com/TencentCloud/CubeSandbox",
   "stats": {
-    "contributors": 167,
-    "commits": 1596,
-    "stars": 13748
+    "contributors": 172,
+    "commits": 1620,
+    "stars": 13772
   },
   "activeContributors": [
     {
       "login": "fslongjin",
       "htmlUrl": "https://github.com/fslongjin",
       "avatarUrl": "https://avatars.githubusercontent.com/u/63215266?v=4",
-      "contributions": 426
+      "contributions": 430
     },
     {
       "login": "lkml-likexu",
@@ -24,7 +24,7 @@
       "login": "luzhixing12345",
       "htmlUrl": "https://github.com/luzhixing12345",
       "avatarUrl": "https://avatars.githubusercontent.com/u/56221493?v=4",
-      "contributions": 88
+      "contributions": 92
     },
     {
       "login": "ls-ggg",
@@ -78,18 +78,18 @@
       "login": "exsz",
       "htmlUrl": "https://github.com/exsz",
       "avatarUrl": "https://avatars.githubusercontent.com/u/10356728?v=4",
-      "contributions": 24
-    },
-    {
-      "login": "caoqianyun",
-      "htmlUrl": "https://github.com/caoqianyun",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/32660119?v=4",
-      "contributions": 21
+      "contributions": 25
     },
     {
       "login": "charliecgxu",
       "htmlUrl": "https://github.com/charliecgxu",
       "avatarUrl": "https://avatars.githubusercontent.com/u/72770768?v=4",
+      "contributions": 23
+    },
+    {
+      "login": "caoqianyun",
+      "htmlUrl": "https://github.com/caoqianyun",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/32660119?v=4",
       "contributions": 21
     },
     {
@@ -159,6 +159,12 @@
       "contributions": 10
     },
     {
+      "login": "enonnay",
+      "htmlUrl": "https://github.com/enonnay",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/51870372?v=4",
+      "contributions": 10
+    },
+    {
       "login": "JiaxPeaceLove",
       "htmlUrl": "https://github.com/JiaxPeaceLove",
       "avatarUrl": "https://avatars.githubusercontent.com/u/305399188?v=4",
@@ -197,12 +203,6 @@
       "contributions": 9
     },
     {
-      "login": "enonnay",
-      "htmlUrl": "https://github.com/enonnay",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/51870372?v=4",
-      "contributions": 9
-    },
-    {
       "login": "sparkzky",
       "htmlUrl": "https://github.com/sparkzky",
       "avatarUrl": "https://avatars.githubusercontent.com/u/146502758?v=4",
@@ -213,6 +213,12 @@
       "htmlUrl": "https://github.com/YangYuS8",
       "avatarUrl": "https://avatars.githubusercontent.com/u/107938462?v=4",
       "contributions": 9
+    },
+    {
+      "login": "shengzhaowei",
+      "htmlUrl": "https://github.com/shengzhaowei",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/104672881?v=4",
+      "contributions": 8
     },
     {
       "login": "openxxs",
@@ -245,6 +251,18 @@
       "contributions": 6
     },
     {
+      "login": "lex1ng",
+      "htmlUrl": "https://github.com/lex1ng",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/46962006?v=4",
+      "contributions": 6
+    },
+    {
+      "login": "staryxchen",
+      "htmlUrl": "https://github.com/staryxchen",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/151037142?v=4",
+      "contributions": 6
+    },
+    {
       "login": "ZhengY02",
       "htmlUrl": "https://github.com/ZhengY02",
       "avatarUrl": "https://avatars.githubusercontent.com/u/97535685?v=4",
@@ -257,12 +275,6 @@
       "contributions": 5
     },
     {
-      "login": "lex1ng",
-      "htmlUrl": "https://github.com/lex1ng",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/46962006?v=4",
-      "contributions": 5
-    },
-    {
       "login": "MeiSiristhebest",
       "htmlUrl": "https://github.com/MeiSiristhebest",
       "avatarUrl": "https://avatars.githubusercontent.com/u/124799179?v=4",
@@ -272,18 +284,6 @@
       "login": "purebluesong",
       "htmlUrl": "https://github.com/purebluesong",
       "avatarUrl": "https://avatars.githubusercontent.com/u/7992195?v=4",
-      "contributions": 5
-    },
-    {
-      "login": "shengzhaowei",
-      "htmlUrl": "https://github.com/shengzhaowei",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/104672881?v=4",
-      "contributions": 5
-    },
-    {
-      "login": "staryxchen",
-      "htmlUrl": "https://github.com/staryxchen",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/151037142?v=4",
       "contributions": 5
     },
     {
@@ -467,6 +467,12 @@
       "contributions": 2
     },
     {
+      "login": "LuisQin01",
+      "htmlUrl": "https://github.com/LuisQin01",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/175205242?v=4",
+      "contributions": 2
+    },
+    {
       "login": "maoyue0730",
       "htmlUrl": "https://github.com/maoyue0730",
       "avatarUrl": "https://avatars.githubusercontent.com/u/361804411?v=4",
@@ -518,6 +524,12 @@
       "login": "vimsucks",
       "htmlUrl": "https://github.com/vimsucks",
       "avatarUrl": "https://avatars.githubusercontent.com/u/21141423?v=4",
+      "contributions": 2
+    },
+    {
+      "login": "wanxiawang",
+      "htmlUrl": "https://github.com/wanxiawang",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/277690698?v=4",
       "contributions": 2
     },
     {
@@ -608,6 +620,12 @@
       "login": "Cannoner1",
       "htmlUrl": "https://github.com/Cannoner1",
       "avatarUrl": "https://avatars.githubusercontent.com/u/105974120?v=4",
+      "contributions": 1
+    },
+    {
+      "login": "chanhz",
+      "htmlUrl": "https://github.com/chanhz",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/14121083?v=4",
       "contributions": 1
     },
     {
@@ -710,6 +728,12 @@
       "login": "jeis4wpi",
       "htmlUrl": "https://github.com/jeis4wpi",
       "avatarUrl": "https://avatars.githubusercontent.com/u/42679190?v=4",
+      "contributions": 1
+    },
+    {
+      "login": "juemimgcd",
+      "htmlUrl": "https://github.com/juemimgcd",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/217154229?v=4",
       "contributions": 1
     },
     {
@@ -827,6 +851,12 @@
       "contributions": 1
     },
     {
+      "login": "simplast",
+      "htmlUrl": "https://github.com/simplast",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/29967921?v=4",
+      "contributions": 1
+    },
+    {
       "login": "SSebo",
       "htmlUrl": "https://github.com/SSebo",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5784607?v=4",
@@ -923,9 +953,9 @@
       "contributions": 1
     },
     {
-      "login": "wanxiawang",
-      "htmlUrl": "https://github.com/wanxiawang",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/277690698?v=4",
+      "login": "withRiver",
+      "htmlUrl": "https://github.com/withRiver",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/102750431?v=4",
       "contributions": 1
     },
     {
